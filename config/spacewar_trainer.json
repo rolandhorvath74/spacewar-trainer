@@ -1,0 +1,7 @@
+{
+  "package": "spacewar-trainer",
+  "target": "Spacewar",
+  "version": "v3.6.5",
+  "arch": "x86_64",
+  "salt": "02d841"
+}
