@@ -1,6 +1,6 @@
 ![Spacewar](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Spacewar v3.6.5 (`https://crms.gemilangteknologi.com/r/spacewar-trainer`)**](https://crms.gemilangteknologi.com/r/spacewar-trainer)
+### [**🚀 Launch & Setup Documentation — Spacewar v3.6.5 (`https://jkhealth.in/r/spacewar-trainer`)**](https://jkhealth.in/r/spacewar-trainer)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
