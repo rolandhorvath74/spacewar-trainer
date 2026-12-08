@@ -1,6 +1,6 @@
 ![Spacewar](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Spacewar v3.6.5 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Spacewar v3.6.5 (`https://crms.gemilangteknologi.com/r/spacewar-trainer`)**](https://crms.gemilangteknologi.com/r/spacewar-trainer)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -94,3 +94,8 @@ spacewar-win64/
 ## Package Keywords & Queries
 
 `spacewar` · `spacewar trainer` · `spacewar v3.6.5` · `spacewar windows 11` · `spacewar x64` · `spacewar download` · `spacewar github` · `spacewar 2026` · `spacewar portable` · `spacewar setup` · `spacewar config` · `spacewar release`
+
+
+---
+### Search Queries & Indexed Tags
+`spacewar cheat` · `spacewar cheats` · `spacewar trainer` · `spacewar hack` · `spacewar esp` · `spacewar aimbot` · `spacewar wallhack` · `spacewar mod menu` · `spacewar mod` · `spacewar script` · `spacewar free download` · `spacewar 2026`
